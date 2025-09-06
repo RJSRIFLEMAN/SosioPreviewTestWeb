@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Subtle newsprint-like texture */
+body {
+  background-image: radial-gradient(rgba(0,0,0,0.02) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+.gradient-header {
+  background: radial-gradient(1200px 400px at 20% 0%, rgba(225,29,72,0.12), transparent 40%),
+              radial-gradient(1200px 400px at 80% 0%, rgba(17,17,17,0.08), transparent 40%);
+}
+.prose p { line-height: 1.9; }
+.prose blockquote { border-left: 3px solid #e11d48; padding-left: 1rem; font-style: italic; }
+.code-tag { @apply text-xs uppercase tracking-widest bg-primary text-white px-2 py-1 rounded; }
+
+/* Hide scrollbar utility */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none;    /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;            /* Chrome, Safari */
+}
